@@ -24,63 +24,24 @@ The main objective of this project is to design and validate a transmission shaf
 This repository is primarily focused on **engineering analysis**, structured as follows:
 
 <details>
-<summary>Click to expand full analysis</summary>
+<summary><strong>Click to expand full analysis</strong></summary>
+  
+## Analysis Overview
 
-### 1. Material Selection
-- Evaluation of candidate materials for shaft manufacturing.
-- Consideration of mechanical properties such as strength, fatigue resistance, and machinability.
-
-### 2. Motor Selection
-- Determination of required power and torque.
-- Selection based on system demands and operating conditions.
-
-### 3. Transmission System Design
-- Selection of sprocket and chain system.
-- Definition of transmission ratios.
-- Integration with motor characteristics.
-
-### 4. Shaft Redesign
-- Adjustment of shaft geometry based on transmission components.
-- Iterative design process considering new loads and constraints.
-
-### 5. Output Elements Selection
-- Belt and pulley system design.
-- Gear train selection and configuration.
-- Individual gear analysis (multiple stages).
-
-### 6. Section Parameters
-- Determination of critical sections along the shaft.
-- Analysis of stress concentration zones.
-
-### 7. Torsional Stress Analysis
-- Calculation of shear stresses due to torque.
-- Verification against material limits.
-
-### 8. Bending and Deflection Analysis
-- Force balance and loading conditions:
-  - Gears
-  - Chains
-  - Belts
-- Static equilibrium equations.
-- Analysis in multiple planes (X-Y and X-Z).
-
-### 9. Mechanical Diagrams
-- Shear force diagrams
-- Bending moment diagrams
-- Slope and deflection curves
-
-### 10. Design Iterations
-- Redesign based on:
-  - Shaft length
-  - Component arrangement
-  - Structural performance
-
-### 11. Bearing Selection
-- Selection based on load conditions and lifespan requirements.
-
-### 12. Static and Dynamic Analysis
-- Static stress verification.
-- Consideration of dynamic effects and operational behavior.
+| # | Analysis Stage | Description |
+|--|--------------|------------|
+| 1 | Material Selection | Strength, fatigue, machinability |
+| 2 | Motor Selection | Power and torque requirements |
+| 3 | Transmission Design | Chains, sprockets, ratios |
+| 4 | Shaft Redesign | Geometry and load adjustments |
+| 5 | Output Elements | Belts, pulleys, gear trains |
+| 6 | Section Parameters | Critical sections and stress zones |
+| 7 | Torsional Analysis | Shear stress verification |
+| 8 | Bending Analysis | Loads and equilibrium (X-Y, X-Z) |
+| 9 | Diagrams | Shear, moment, deflection |
+| 10 | Iterations | Design optimization |
+| 11 | Bearings | Load and lifespan selection |
+| 12 | Static/Dynamic | Stress and dynamic behavior |
 
 </details>
 
