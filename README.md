@@ -23,6 +23,9 @@ The main objective of this project is to design and validate a transmission shaf
 ## Analysis Overview
 This repository is primarily focused on **engineering analysis**, structured as follows:
 
+<details>
+<summary>Click to expand full analysis</summary>
+
 ### 1. Material Selection
 - Evaluation of candidate materials for shaft manufacturing.
 - Consideration of mechanical properties such as strength, fatigue resistance, and machinability.
@@ -78,6 +81,8 @@ This repository is primarily focused on **engineering analysis**, structured as 
 ### 12. Static and Dynamic Analysis
 - Static stress verification.
 - Consideration of dynamic effects and operational behavior.
+
+</details>
 
 ## Key Features
 - Comprehensive mechanical design methodology.
